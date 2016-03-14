@@ -6,6 +6,12 @@ Menu
 
 Menu needs a huge amount of work
 
+Settings - 
+* Dark/Light
+* SFX
+* Music
+* Status Bar
+
 Level
 
 Add Reset Button so that if ball somehow goes off screen we can reset the game
