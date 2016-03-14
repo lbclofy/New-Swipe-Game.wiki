@@ -14,6 +14,7 @@ Settings -
 
 Level
 
-Add Reset Button so that if ball somehow goes off screen we can reset the game
+* Add reset button
+* Erase polish
+* Add ghosts
 
-The erase stuff is jankey but screw it
